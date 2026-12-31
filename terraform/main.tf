@@ -101,6 +101,6 @@ resource "aws_ecs_service" "app" {
 }
 
 output "ecs_console_url" {
-  value = "https://${var.aws_region}.console.aws.amazon.com/ecs/v2/clusters/devops-ecs-starter-cluster/services/devops-ecs-starter-service/tasks/"
+  value = "https://${var.aws_region}.console.aws.amazon.com/ecs/v2/clusters/${var.project_name}-cluster/services/${var.project_name}-service/tasks/"
 }
 
